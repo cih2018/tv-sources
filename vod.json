@@ -3,38 +3,6 @@
  "wallpaper": "",
  "sites": [
   {
-   "key": "juliang",
-   "name": "巨量影视",
-   "type": 1,
-   "api": "https://api.juliang.live/api/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "categories": [
-    "电影",
-    "电视剧",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "悬疑片",
-    "战争片",
-    "内地剧",
-    "香港剧",
-    "台湾剧",
-    "韩剧",
-    "日剧",
-    "欧美剧",
-    "大陆综艺",
-    "中国动漫",
-    "少儿动漫",
-    "动画电影",
-    "纪录片"
-   ]
-  },
-  {
    "key": "hongniu",
    "name": "红牛资源",
    "type": 1,
@@ -68,31 +36,12 @@
     "欧美动漫",
     "大陆综艺",
     "古装仙侠",
-    "现代都市",
     "言情总裁",
     "反转爽剧",
     "脑洞悬疑",
-    "AI漫剧"
-   ]
-  },
-  {
-   "key": "modu",
-   "name": "魔都动漫",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "categories": [
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "动漫电影",
-    "记录片",
-    "电影",
-    "连续剧",
-    "综艺"
+    "穿越年代",
+    "AI漫剧",
+    "重生民国"
    ]
   }
  ],
@@ -102,21 +51,131 @@
  "flags": [],
  "ads": [],
  "homeTabs": [
-  {"name": "热门电影", "site": "juliang", "typeId": "1", "typeName": "电影"},
-  {"name": "动作电影", "site": "juliang", "typeId": "101", "typeName": "动作片"},
-  {"name": "喜剧电影", "site": "juliang", "typeId": "102", "typeName": "喜剧片"},
-  {"name": "科幻电影", "site": "juliang", "typeId": "104", "typeName": "科幻片"},
-  {"name": "恐怖电影", "site": "juliang", "typeId": "105", "typeName": "恐怖片"},
-  {"name": "热播剧集", "site": "juliang", "typeId": "2", "typeName": "电视剧"},
-  {"name": "内地剧", "site": "juliang", "typeId": "201", "typeName": "内地剧"},
-  {"name": "香港剧", "site": "juliang", "typeId": "202", "typeName": "香港剧"},
-  {"name": "韩剧", "site": "juliang", "typeId": "204", "typeName": "韩剧"},
-  {"name": "欧美剧", "site": "juliang", "typeId": "206", "typeName": "欧美剧"},
-  {"name": "热播综艺", "site": "juliang", "typeId": "401", "typeName": "大陆综艺"},
-  {"name": "热播动漫", "site": "hongniu", "typeId": "36", "typeName": "中国动漫"},
-  {"name": "少儿动画", "site": "hongniu", "typeId": "20", "typeName": "动漫电影"},
-  {"name": "纪录片", "site": "hongniu", "typeId": "19", "typeName": "纪录片"},
-  {"name": "红牛剧场", "site": "hongniu", "typeId": "44", "typeName": "现代都市"},
-  {"name": "红牛短剧", "site": "hongniu", "typeId": "48", "typeName": "反转爽剧"}
+  {
+   "name": "最新电影",
+   "site": "hongniu",
+   "typeId": "movie_home",
+   "typeName": "最新电影"
+  },
+  {
+   "name": "动作电影",
+   "site": "hongniu",
+   "typeId": "5",
+   "typeName": "动作片"
+  },
+  {
+   "name": "喜剧电影",
+   "site": "hongniu",
+   "typeId": "6",
+   "typeName": "喜剧片"
+  },
+  {
+   "name": "科幻电影",
+   "site": "hongniu",
+   "typeId": "8",
+   "typeName": "科幻片"
+  },
+  {
+   "name": "恐怖电影",
+   "site": "hongniu",
+   "typeId": "9",
+   "typeName": "恐怖片"
+  },
+  {
+   "name": "热播剧集",
+   "site": "hongniu",
+   "typeId": "12",
+   "typeName": "国产剧"
+  },
+  {
+   "name": "内地剧",
+   "site": "hongniu",
+   "typeId": "12",
+   "typeName": "内地剧"
+  },
+  {
+   "name": "香港剧",
+   "site": "hongniu",
+   "typeId": "13",
+   "typeName": "香港剧"
+  },
+  {
+   "name": "韩剧",
+   "site": "hongniu",
+   "typeId": "18",
+   "typeName": "韩剧"
+  },
+  {
+   "name": "欧美剧",
+   "site": "hongniu",
+   "typeId": "15",
+   "typeName": "欧美剧"
+  },
+  {
+   "name": "热播综艺",
+   "site": "hongniu",
+   "typeId": "39",
+   "typeName": "大陆综艺"
+  },
+  {
+   "name": "热播动漫",
+   "site": "hongniu",
+   "typeId": "36",
+   "typeName": "中国动漫"
+  },
+  {
+   "name": "少儿动画",
+   "site": "hongniu",
+   "typeId": "20",
+   "typeName": "动漫电影"
+  },
+  {
+   "name": "纪录片",
+   "site": "hongniu",
+   "typeId": "19",
+   "typeName": "纪录片"
+  },
+  {
+   "name": "言情总裁",
+   "site": "hongniu",
+   "typeId": "46",
+   "typeName": "言情总裁"
+  },
+  {
+   "name": "古装仙侠",
+   "site": "hongniu",
+   "typeId": "43",
+   "typeName": "古装仙侠"
+  },
+  {
+   "name": "反转爽剧",
+   "site": "hongniu",
+   "typeId": "48",
+   "typeName": "反转爽剧"
+  },
+  {
+   "name": "脑洞悬疑",
+   "site": "hongniu",
+   "typeId": "49",
+   "typeName": "脑洞悬疑"
+  },
+  {
+   "name": "穿越年代",
+   "site": "hongniu",
+   "typeId": "45",
+   "typeName": "穿越年代"
+  },
+  {
+   "name": "AI漫剧",
+   "site": "hongniu",
+   "typeId": "51",
+   "typeName": "AI漫剧"
+  },
+  {
+   "name": "重生民国",
+   "site": "hongniu",
+   "typeId": "47",
+   "typeName": "重生民国"
+  }
  ]
 }
