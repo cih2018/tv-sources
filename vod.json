@@ -3,36 +3,35 @@
  "wallpaper": "",
  "sites": [
   {
-   "key": "bdzy",
-   "name": "综合影视",
+   "key": "juliang",
+   "name": "巨量影视",
    "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "api": "https://api.juliang.live/api/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
    "categories": [
+    "电影",
+    "电视剧",
     "动作片",
     "喜剧片",
     "爱情片",
     "科幻片",
     "恐怖片",
     "剧情片",
+    "悬疑片",
     "战争片",
-    "大陆剧",
-    "欧美剧",
+    "内地剧",
+    "香港剧",
+    "台湾剧",
     "韩剧",
     "日剧",
-    "港澳剧",
-    "台湾剧",
-    "泰剧",
+    "欧美剧",
     "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画电影"
+    "中国动漫",
+    "少儿动漫",
+    "动画电影",
+    "纪录片"
    ]
   },
   {
@@ -64,29 +63,15 @@
     "韩剧",
     "纪录片",
     "动漫电影",
-    "伦理片",
-    "体育赛事",
-    "短剧",
-    "预告片",
-    "足球",
-    "篮球",
-    "台球",
-    "其他赛事",
     "中国动漫",
     "日本动漫",
     "欧美动漫",
     "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "欧美综艺",
     "古装仙侠",
     "现代都市",
-    "穿越年代",
     "言情总裁",
-    "重生民国",
     "反转爽剧",
     "脑洞悬疑",
-    "擦边短剧",
     "AI漫剧"
    ]
   },
@@ -117,47 +102,21 @@
  "flags": [],
  "ads": [],
  "homeTabs": [
-  {
-   "name": "热门电影",
-   "site": "bdzy",
-   "typeId": "11",
-   "typeName": "剧情片"
-  },
-  {
-   "name": "热播剧集",
-   "site": "bdzy",
-   "typeId": "13",
-   "typeName": "大陆剧"
-  },
-  {
-   "name": "热播综艺",
-   "site": "bdzy",
-   "typeId": "25",
-   "typeName": "大陆综艺"
-  },
-  {
-   "name": "热播动漫",
-   "site": "hongniu",
-   "typeId": "36",
-   "typeName": "中国动漫"
-  },
-  {
-   "name": "少儿动画",
-   "site": "hongniu",
-   "typeId": "20",
-   "typeName": "动漫电影"
-  },
-  {
-   "name": "纪录片",
-   "site": "hongniu",
-   "typeId": "19",
-   "typeName": "纪录片"
-  },
-  {
-   "name": "红牛剧场",
-   "site": "hongniu",
-   "typeId": "44",
-   "typeName": "现代都市"
-  }
+  {"name": "热门电影", "site": "juliang", "typeId": "1", "typeName": "电影"},
+  {"name": "动作电影", "site": "juliang", "typeId": "101", "typeName": "动作片"},
+  {"name": "喜剧电影", "site": "juliang", "typeId": "102", "typeName": "喜剧片"},
+  {"name": "科幻电影", "site": "juliang", "typeId": "104", "typeName": "科幻片"},
+  {"name": "恐怖电影", "site": "juliang", "typeId": "105", "typeName": "恐怖片"},
+  {"name": "热播剧集", "site": "juliang", "typeId": "2", "typeName": "电视剧"},
+  {"name": "内地剧", "site": "juliang", "typeId": "201", "typeName": "内地剧"},
+  {"name": "香港剧", "site": "juliang", "typeId": "202", "typeName": "香港剧"},
+  {"name": "韩剧", "site": "juliang", "typeId": "204", "typeName": "韩剧"},
+  {"name": "欧美剧", "site": "juliang", "typeId": "206", "typeName": "欧美剧"},
+  {"name": "热播综艺", "site": "juliang", "typeId": "401", "typeName": "大陆综艺"},
+  {"name": "热播动漫", "site": "hongniu", "typeId": "36", "typeName": "中国动漫"},
+  {"name": "少儿动画", "site": "hongniu", "typeId": "20", "typeName": "动漫电影"},
+  {"name": "纪录片", "site": "hongniu", "typeId": "19", "typeName": "纪录片"},
+  {"name": "红牛剧场", "site": "hongniu", "typeId": "44", "typeName": "现代都市"},
+  {"name": "红牛短剧", "site": "hongniu", "typeId": "48", "typeName": "反转爽剧"}
  ]
 }
