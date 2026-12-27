@@ -1,0 +1,118 @@
+{
+ "spider": "",
+ "wallpaper": "",
+ "sites": [
+  {
+   "key": "hongniu",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "categories": [
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "港澳剧",
+    "日剧",
+    "欧美剧",
+    "台湾剧",
+    "泰剧",
+    "韩剧",
+    "纪录片",
+    "动漫电影",
+    "伦理片",
+    "体育赛事",
+    "短剧",
+    "预告片",
+    "足球",
+    "篮球",
+    "台球",
+    "其他赛事",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫",
+    "大陆综艺",
+    "日韩综艺",
+    "港台综艺",
+    "欧美综艺",
+    "古装仙侠",
+    "现代都市",
+    "穿越年代",
+    "言情总裁",
+    "重生民国",
+    "反转爽剧",
+    "脑洞悬疑",
+    "擦边短剧",
+    "AI漫剧"
+   ]
+  },
+  {
+   "key": "modu",
+   "name": "魔都动漫",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "categories": [
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "动漫电影",
+    "记录片",
+    "电影",
+    "连续剧",
+    "综艺"
+   ]
+  }
+ ],
+ "parses": [],
+ "rules": [],
+ "doh": [],
+ "flags": [],
+ "ads": [],
+ "homeTabs": [
+  {
+   "name": "热门电影",
+   "typeId": "10",
+   "typeName": "剧情片"
+  },
+  {
+   "name": "热播剧集",
+   "typeId": "12",
+   "typeName": "国产剧"
+  },
+  {
+   "name": "热播综艺",
+   "typeId": "39",
+   "typeName": "大陆综艺"
+  },
+  {
+   "name": "热播动漫",
+   "typeId": "36",
+   "typeName": "中国动漫"
+  },
+  {
+   "name": "少儿动画",
+   "typeId": "20",
+   "typeName": "动漫电影"
+  },
+  {
+   "name": "纪录片",
+   "typeId": "19",
+   "typeName": "纪录片"
+  }
+ ]
+}
