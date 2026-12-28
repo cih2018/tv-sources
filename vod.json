@@ -3,6 +3,29 @@
  "wallpaper": "",
  "sites": [
   {
+   "key": "juliang",
+   "name": "巨量影视",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "内地剧",
+    "香港剧",
+    "韩剧",
+    "欧美剧",
+    "大陆综艺"
+   ]
+  },
+  {
    "key": "hongniu",
    "name": "红牛资源",
    "type": 1,
@@ -53,68 +76,68 @@
  "homeTabs": [
   {
    "name": "最新电影",
-   "site": "hongniu",
+   "site": "juliang",
    "typeId": "movie_home",
    "typeName": "最新电影"
   },
   {
    "name": "动作电影",
-   "site": "hongniu",
-   "typeId": "5",
+   "site": "juliang",
+   "typeId": "101",
    "typeName": "动作片"
   },
   {
    "name": "喜剧电影",
-   "site": "hongniu",
-   "typeId": "6",
+   "site": "juliang",
+   "typeId": "102",
    "typeName": "喜剧片"
   },
   {
    "name": "科幻电影",
-   "site": "hongniu",
-   "typeId": "8",
+   "site": "juliang",
+   "typeId": "104",
    "typeName": "科幻片"
   },
   {
    "name": "恐怖电影",
-   "site": "hongniu",
-   "typeId": "9",
+   "site": "juliang",
+   "typeId": "105",
    "typeName": "恐怖片"
   },
   {
    "name": "热播剧集",
-   "site": "hongniu",
-   "typeId": "12",
-   "typeName": "国产剧"
+   "site": "juliang",
+   "typeId": "201",
+   "typeName": "内地剧"
   },
   {
    "name": "内地剧",
-   "site": "hongniu",
-   "typeId": "12",
+   "site": "juliang",
+   "typeId": "201",
    "typeName": "内地剧"
   },
   {
    "name": "香港剧",
-   "site": "hongniu",
-   "typeId": "13",
+   "site": "juliang",
+   "typeId": "202",
    "typeName": "香港剧"
   },
   {
    "name": "韩剧",
-   "site": "hongniu",
-   "typeId": "18",
+   "site": "juliang",
+   "typeId": "204",
    "typeName": "韩剧"
   },
   {
    "name": "欧美剧",
-   "site": "hongniu",
-   "typeId": "15",
+   "site": "juliang",
+   "typeId": "206",
    "typeName": "欧美剧"
   },
   {
    "name": "热播综艺",
-   "site": "hongniu",
-   "typeId": "39",
+   "site": "juliang",
+   "typeId": "401",
    "typeName": "大陆综艺"
   },
   {
